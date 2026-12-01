@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # Meta AI Desktop + Git-FED Static Site
 
 A local Electron launcher for a remote Meta AI Android build, paired with a dark, animated Git-FED promotional site that can be deployed as plain static HTML.
