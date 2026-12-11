@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Meta-AI-Desktop, please cite it as below."
+type: software
+title: Meta-AI-Desktop
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Meta AI Desktop - a local Electron launcher for a remote Meta AI Android build, paired with a dark animated promotional static site."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Meta-AI-Desktop"
+url: "https://museaibot.github.io/Meta-AI-Desktop/"
+license: MIT
+keywords:
+  - muse-ai
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes

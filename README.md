@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Meta-AI-Desktop&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Meta-AI-Desktop banner" />
 # Meta-AI-Desktop
+
+![Meta-AI-Desktop](assets/hero.svg)
 > Meta AI Desktop - a local Electron launcher for a remote Meta AI Android build, paired with a dark animated promotional static site.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
