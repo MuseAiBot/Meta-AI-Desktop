@@ -2,7 +2,7 @@
 
 # Meta-AI-Desktop
 
-![Meta-AI-Desktop](assets/hero.svg)
+
 > Meta AI Desktop - a local Electron launcher for a remote Meta AI Android build, paired with a dark animated promotional static site.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
